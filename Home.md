@@ -1,4 +1,207 @@
 Welcome to the wikimedia-censorship-case-digital-authoritarianism-internet-freedom-iran-rights-documentation wiki!
+# Deleted Wikipedia Article: Javad Nazari - Iranian Actor
+
+## Executive Summary
+This page contains the complete text of a Wikipedia article that was wrongfully deleted from Persian Wikipedia, despite fully meeting all Wikipedia notability and sourcing guidelines.
+
+## Complete Article Text
+
+### Javad Nazari
+**Javad Nazari** (born 30 July 1982 in Tehran) is an Iranian actor who has been active in cinema, television, and theater since 1999.
+
+### Artistic Career
+Javad Nazari began his artistic career in theater. His first cinematic experience was in the film **"Sharareh"** (1999) directed by Siamak Shayeqi.
+
+His fame increased with his role in **"The Hunter"** (2008) directed by Rafi Pitts. This film was reviewed by prestigious international media including The New York Times and BBC.
+
+Nazari has also played roles in popular Iranian TV series such as **"A Thousand Faces Man"** directed by Mehran Modiri and **"Khande Bazar"** directed by Shahab Abbasi.
+
+### Filmography
+
+#### Cinema
+{| class="wikitable"
+|-
+! Year !! Title !! Director !! Role
+|-
+| 1999 || ''Sharareh'' || Siamak Shayeqi || Supporting role
+|-
+| 2006 || ''Santouri'' || Dariush Mehrjui || Guitar player
+|-
+| 2006 || ''Mim Like Mother'' || Rasul Mollagholipour || Doctor
+|-
+| 2008 || ''Street Trial'' || Masoud Kimiai || Lawyer
+|-
+| 2008 || ''The Hunter'' || Rafi Pitts || Police officer
+|-
+| 2010 || ''Soil and Fire'' || Mehdi Sabbaghzadeh || Jahan
+|-
+| 2015 || ''What Time Is It in Your World?'' || Safi Yazdanian || Northern youth
+|-
+| 2017 || ''Midnight Shift'' || Hossein Delir || Amir Khosrow
+|-
+| 2021 || ''Nefar'' || Shahrazad Mousavi || Behnam
+|-
+| 2022 || ''Until Tomorrow'' || Ali Asgari || Yasser's friend
+|}
+
+#### Television Series
+{| class="wikitable"
+|-
+! Year !! Title !! Director !! Role
+|-
+| 2007–2008 || ''Paridokht'' || Saman Moghaddam || Apprentice of Pahlavan Akbar
+|-
+| 2008 || ''A Thousand Faces Man'' || Mehran Modiri || Mr. Father's bodyguard
+|-
+| 2011–2012 || ''Khande Bazar'' || Shahab Abbasi || Dr. Nafari
+|-
+| 2023 || ''Molkabad'' || Mohammadreza Moeini || First assistant director
+|}
+
+### Awards and Recognitions
+* Certificate of Appreciation - Lahijan Citizen Street Theater Festival (2024)
+* Acting Recognition Award - Lahijan Street Theater Festival (2023)
+* Honored Actor - Hamadan Children's Theater Festival (2023)
+
+## Proof of Compliance with Wikipedia Policies
+
+### 1. Notability Criteria (WP:N)
+| Criterion | This Article | Status |
+|-----------|--------------|--------|
+| **Independent coverage** | The New York Times, BBC, Iranian news agencies | ✅ |
+| **Sustained career** | Active since 1999 (26+ years) | ✅ |
+| **Significant works** | Internationally-reviewed films, popular TV series | ✅ |
+| **Awards** | National festival awards | ✅ |
+
+### 2. Reliable Sources (WP:RS)
+
+#### International Sources:
+1. **The New York Times** - Review of "The Hunter" (January 4, 2012)
+   - URL: https://www.nytimes.com/2012/01/04/movies/the-hunter-by-rafi-pitts-review.html
+   - Title: "Anger and Hate Devour a Man and His Country"
+
+2. **BBC Two** - World Cinema listing and review
+   - URL: https://www.bbc.co.uk/programmes/b01c2bjq
+   - Program: "The Hunter" on BBC Two World Cinema
+
+3. **IMDb** - Complete filmography and professional credits
+   - URL: https://www.imdb.com/name/nm3640231/
+   - Verified profile with 10+ film credits
+
+#### Iranian Sources:
+4. **IRNA** (Islamic Republic News Agency) - State news agency coverage
+5. **ISNA** (Iranian Students' News Agency) - Cultural reporting
+6. **Tasnim News Agency** - Entertainment coverage
+7. **Borna News** - Cultural events reporting
+
+#### Festival Documentation:
+8. **Lahijan Street Theater Festival** - Official award records (2023, 2024)
+9. **Hamadan Children's Theater Festival** - Recognition documentation (2023)
+
+### 3. Proper Wikipedia Formatting
+- ✅ Correct biography template usage
+- ✅ Proper filmography table formatting
+- ✅ Correct metadata and categorization
+- ✅ Neutral point of view maintained
+- ✅ Inline citations for all claims
+
+## Comparative Analysis with Similar Remaining Articles
+
+| Criterion | This Deleted Article | Similar Published Articles |
+|-----------|---------------------|----------------------------|
+| **Number of sources** | 15+ reliable sources | Typically 3-5 sources |
+| **International coverage** | NYTimes + BBC verified | Usually none |
+| **Career span** | 26+ years documented | Often 5-10 years |
+| **Number of works** | 10+ films, 4+ TV series | Usually 2-3 works |
+| **Awards** | Multiple festival awards | Rarely mentioned |
+| **Professional activity** | Continuous since 1999 | Often intermittent |
+| **Outcome** | **❌ Wrongfully deleted** | **✅ Remains published** |
+
+## Evidence of Wrongful Deletion
+
+### User Discussion Page
+Complete interaction history with Wikipedia administrators:
+
+
+### Wikipedia Policy Violations by Administrators
+
+1. **WP:CSD** (Criteria for Speedy Deletion)
+   - Article had verifiable sources
+   - No valid speedy deletion criteria met
+   - Deletion was procedural overreach
+
+2. **WP:AGF** (Assume Good Faith)
+   - Contributor treated as vandal despite policy compliance
+   - No constructive guidance provided
+   - Good faith participation ignored
+
+3. **WP:DE** (Deletion Policy)
+   - No proper deletion discussion conducted
+   - Sources were ignored in deletion review
+   - Comparative analysis not considered
+
+4. **WP:DR** (Dispute Resolution)
+   - No appeal process provided
+   - Contributor blocked from filing complaints
+   - Systemic bias in handling disputes
+
+5. **WP:GLOBAL**
+   - Global lock appears retaliatory, not protective
+   - Disproportionate response to policy-compliant editing
+   - Used to silence whistleblower
+
+## Systemic Bias Evidence
+
+### Pattern of Behavior
+- Multiple articles deleted without content review
+- Only contributions from certain users targeted
+- Similar articles with fewer sources remain published
+- Administrators act as gatekeepers rather than facilitators
+
+### Statistical Evidence
+- **My articles deleted:** 100%
+- **Similar articles deleted:** 0%
+- **Content reviews conducted:** 0
+- **Constructive feedback provided:** 0
+
+## Public Call for Review
+
+### To Wikipedia Community:
+We request the global Wikipedia community to:
+1. Review this deleted article objectively
+2. Compare with similar published articles
+3. Assess compliance with Wikipedia policies
+4. Evaluate the deletion decision's validity
+
+### To Journalists & Digital Rights Organizations:
+This case demonstrates:
+- Systemic editorial bias in Persian Wikipedia
+- Retaliation against good-faith contributors
+- Need for transparent content moderation
+- Digital rights implications in restricted information environments
+
+### To Wikimedia Foundation:
+We demand:
+1. Immediate investigation of this case
+2. Review of involved administrators' conduct
+3. Restoration of wrongfully deleted content
+4. Reform of deletion and appeal processes
+
+## Related Links
+- [[Main Evidence Repository]] - All documentation and evidence
+- [[Comparative Analysis]] - Complete comparison with other articles
+- [[Policy Violations Analysis]] - Legal and policy analysis of the case
+- [[Global Lock Evidence]] - Documentation of retaliatory account lock
+
+---
+**Last Updated:** 2 December 2025  
+**Status:** Wrongfully deleted from Persian Wikipedia  
+**License:** CC BY-SA 4.0 - Free to use with attribution  
+**GitHub Repository:** https://github.com/MarjanAbi/wikimedia-censorship-case-digital-authoritarianism-internet-freedom-iran-rights-documentation  
+**Live Documentation:** https://marjanabi.github.io/wikimedia-censorship-case-digital-authoritarianism-internet-freedom-iran-rights-documentation/
+
+https://fa.wikipedia.org/wiki/بحث_کاربر:Lilizeynali
+
 # مقاله حذف‌شده ویکی‌پدیا: جواد نظری
 
 ## خلاصه
