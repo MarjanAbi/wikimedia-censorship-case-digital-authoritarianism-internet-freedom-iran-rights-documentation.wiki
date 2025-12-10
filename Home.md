@@ -1,3 +1,19 @@
+
+![Screenshot_۲۰۲۵۱۲۱۰-۲۲۵۹۴۵_Chrome](https://github.com/user-attachments/assets/70660354-ae76-4508-abcf-db05bec22fc1)
+![Screenshot_۲۰۲۵۱۲۱۰-۱۷۰۵۱۶_Chrome](https://github.com/user-attachments/assets/534a5458-10ac-45f8-8c04-5587b7fc5c0b)
+![Screenshot_۲۰۲۵۱۲۰۱-۱۵۰۶۲۵_Chrome](https://github.com/user-attachments/assets/e1cd3668-1e58-4981-8d38-6db8e8c16576)
+![Screenshot_۲۰۲۵۱۲۰۱-۱۵۰۵۵۰_Chrome](https://github.com/user-attachments/assets/944d23f7-1d1f-4976-9196-5b7b9745022f)
+![Screenshot_۲۰۲۵۱۲۰۱-۱۵۰۴۵۵_Chrome](https://github.com/user-attachments/assets/665a0302-de99-499d-9c72-4fb167ff944f)
+![Screenshot_۲۰۲۵۱۲۰۱-۱۵۰۳۲۶_Chrome](https://github.com/user-attachments/assets/80a0a549-2229-4ad3-94e4-43dcd6f0fc20)
+![Screenshot_۲۰۲۵۱۲۰۱-۱۵۰۳۱۹_Chrome](https://github.com/user-attachments/assets/6a415ba4-22e9-4fbc-97c5-7bf9d4b37e7c)
+Scrin
+![Screenshot_۲۰۲۵۱۲۰۱-۱۵۰۲۵۴_Chrome](https://github.com/user-attachments/assets/364380b5-8e13-402b-8adc-c234a04e9e53)
+![Screenshot_۲۰۲۵۱۲۰۱-۱۵۰۲۱۸_Chrome](https://github.com/user-attachments/assets/fd5b0443-87eb-4abc-bc61-8f8b65a52af6)
+I
+![Screenshot_۲۰۲۵۱۲۰۱-۱۵۰۲۰۷_Chrome](https://github.com/user-attachments/assets/ac2818ea-a3bd-4703-be3c-ded030c24f46)
+H
+![Screenshot_۲۰۲۵۱۲۰۱-۱۵۰۱۴۶_Chrome](https://github.com/user-attachments/assets/53a4fd74-c493-4a16-ac17-6b2658423daf)
+![Screenshot_۲۰۲۵۱۲۰۱-۱۵۰۱۳۰_Chrome](https://github.com/user-attachments/assets/c0568520-6b8c-4e2a-9f5d-e8bb59e895c3)
 Welcome to the wikimedia-censorship-case-digital-authoritarianism-internet-freedom-iran-rights-documentation wiki!
 # Deleted Wikipedia Article: Javad Nazari - Iranian Actor
 
